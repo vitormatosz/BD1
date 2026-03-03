@@ -1,0 +1,30 @@
+Vitor Matos - Atividade: Banco de Dados 1
+
+- O que é um Projeto de Banco de Dados?
+
+Um projeto de banco de dados é o processo estruturado de planejar, modelar e organizar dados para armazenamento eficiente, seguro e rápido acesso. Envolve definir tabelas, relacionamentos e a estrutura (esquema) para atender às necessidades de informações, garantindo integridade e otimizando o desempenho de sistemas. É dividido em etapas como: 
+
+Análise de Requisitos: Coleta e documentação das necessidades de dados do usuário.
+
+Modelagem Conceitual: Criação de um esquema de alto nível (ex: Diagrama Entidade-Relacionamento) independente do sistema gerenciador, como explicado na DevMedia.
+
+Modelagem Lógica: Mapeamento do modelo conceitual para um modelo de banco de dados específico (relacional, NoSQL), definindo tabelas, colunas e chaves.
+
+Modelagem Física: Implementação técnica, definindo índices, partições e armazenamento no banco de dados (ex: MySQL, Oracle).
+
+- O que é um Sistema de Banco de Dados?
+
+Um sistema de banco de dados é um conjunto estruturado e digital de informações inter-relacionadas, gerenciado por um software especializado (SGBD) que permite armazenar, organizar, recuperar e manipular dados com segurança e eficiência. Ele facilita a gestão de grandes volumes de informações, superando limitações de arquivos simples, e é fundamental para aplicações web e corporativas. Componentes Principais:
+Dados: As informações reais, estruturadas (relacionais) ou não estruturadas.
+
+Hardware: Computadores, servidores e discos onde os dados residem.
+
+Software (SGBD/DBMS): Programa (ex: MySQL, MongoDB) que interage com os dados.
+
+Usuários: Administradores, programadores e usuários finais. 
+
+Principais Tipos:
+
+Relacionais (SQL): Dados organizados em tabelas com linhas e colunas (ex: MySQL, PostgreSQL, Oracle).
+
+Não Relacionais (NoSQL): Flexíveis, para dados não estruturados ou grandes volumes (ex: MongoDB, Cassandra). 
