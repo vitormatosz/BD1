@@ -1,9 +1,0 @@
-Banco de Dados1 - Atividade
-
-- O que é um Projeto de Banco de Dados?
-
-Um projeto de banco de dados é o processo estruturado de planejar, modelar e organizar dados para armazenamento eficiente, seguro e rápido acesso. Envolve definir tabelas, relacionamentos e a estrutura (esquema) para atender às necessidades de informações, garantindo integridade e otimizando o desempenho de sistemas. É dividido em etapas como: Análise de Requisitos, Modelagem Conceitual, Modelagem Lógica e Modelagem Física.
-
-- O que é um Sistema de Banco de Dados?
-
-Um sistema de banco de dados é um conjunto estruturado e digital de informações inter-relacionadas, gerenciado por um software especializado (SGBD) que permite armazenar, organizar, recuperar e manipular dados com segurança e eficiência. Ele facilita a gestão de grandes volumes de informações, superando limitações de arquivos simples, e é fundamental para aplicações web e corporativas. Seus principais aspectos são: o SGBD, os Componentes, seus tipos Relacionais e Não Relacionais.
